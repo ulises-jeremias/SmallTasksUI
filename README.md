@@ -4,6 +4,14 @@ SmallTasksTwitterUI es una aplicación web diseñada para la creación de pipeli
 
 Para lograr esto, SmallTasksTwitterUI utiliza [SmallTasksToolkit](https://github.com/ulises-jeremias/SmallTasksToolkit). Este último es un framework para la construcción de pipelines interactivas en la web. Este depende de seaside y bootstrap.
 
+## Status / Estado
+
+> **⚠️ Unmaintained / Sin mantenimiento**
+>
+> This project is no longer actively maintained. It does not receive updates, bug fixes, or support, and is kept for historical and reference purposes only.
+>
+> Este proyecto ya no recibe mantenimiento activo. No se actualiza, no recibe correcciones ni soporte, y se conserva únicamente con fines históricos y de referencia.
+
 ## SmallTasksToolkit
 
 Es un framework que implementa interfaces de usuario para trabajar de forma interactiva al momento de crear pipelines. El mismo extiende de [SmallTasks](https://github.com/SmallTasksFramework/SmallTasks) y [SmallTasksTwitter](https://github.com/SmallTasksFramework/SmallTasksTwitter), permitiendo la aplicación de distintas tareas a un transmisión de tweets determinada.
@@ -20,10 +28,10 @@ Por cada tarea se puede ver su nombre y una opción la cual permite agregar dich
 
 #### Tareas
 
-Las tareas que proveé el freamework son las siguiente:
+Las tareas que provee el framework son las siguientes:
 
 - **File Reporter Task**
-Esta tarea permite persistir cualquier dato en un archivo. La configuración del tipo de archivo y nombre se explica más adelante. En resumen, el framework proveé las siguientes extensiones.
+Esta tarea permite persistir cualquier dato en un archivo. La configuración del tipo de archivo y nombre se explica más adelante. En resumen, el framework provee las siguientes extensiones.
     - STON
     - FUEL
     - TXT
@@ -76,10 +84,10 @@ Permite configurar el hashtag del cual se descargarán tweets.
 Permite cambiar de pipelines. Como se dijo anteriormente, se pueden configurar varios pipelines. Una vez agregado uno, una nueva configuración estará disponible. Si se desea modificar alguno de los ya guardados, estos botones pueden ser la solución.
 
 3. **Limpiar configuración**
-Este boton es muy importante para la liberación de la memoria. Permite borrar todos los componentes que quedan guardados, y a su vez, los pipelines viejos. Se persisten estos datos, dado que una persona podria querer modificar un pipeline que utilizó anteriormente, para poder así utilizarlo una vez más. Este boton permite borrar dichas configuraciones.
+Este botón es muy importante para la liberación de la memoria. Permite borrar todos los componentes que quedan guardados, y a su vez, los pipelines viejos. Se persisten estos datos, dado que una persona podria querer modificar un pipeline que utilizó anteriormente, para poder así utilizarlo una vez más. Este botón permite borrar dichas configuraciones.
 
 4. **Agregar pipeline**
-Una vez configurado un pipeline, podrá guardarse para comenzar a crear uno nuevo. Es importante saber que, si un pipeline no se guarda con dicha opción, el mismo no tendrá lugar durante la descarga de tweets. Al lado del boton, puede ver la cantidad de pipelines ya agregados.
+Una vez configurado un pipeline, podrá guardarse para comenzar a crear uno nuevo. Es importante saber que, si un pipeline no se guarda con dicha opción, el mismo no tendrá lugar durante la descarga de tweets. Al lado del botón, puede ver la cantidad de pipelines ya agregados.
 
 Por último, el botón Run Pipeline permite empezar la descarga de tweet y aplicar los pipelines.
 
